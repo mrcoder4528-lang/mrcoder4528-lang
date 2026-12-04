@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
-<rect width="1200" height="250" rx="18" fill="#0D1117" stroke="#303846"/>
-<g font-family="Arial,sans-serif">
-<text x="30" y="42" fill="#F6A08F" font-size="15" font-weight="700" letter-spacing="2">FRONTEND</text>
-<text x="30" y="82" fill="#F8FAFC" font-size="21" font-weight="600">React.js  ·  Next.js  ·  TypeScript  ·  JavaScript</text>
-<path d="M30 102h1140" stroke="#303846"/>
-<text x="30" y="137" fill="#F6A08F" font-size="15" font-weight="700" letter-spacing="2">BACKEND & DATA</text>
-<text x="30" y="177" fill="#F8FAFC" font-size="21" font-weight="600">Node.js  ·  Express  ·  Laravel  ·  PostgreSQL  ·  MySQL  ·  Redis</text>
-<path d="M30 197h1140" stroke="#303846"/>
-<text x="30" y="230" fill="#F6A08F" font-size="14" font-weight="700">CLOUD / DEVOPS</text>
-<text x="260" y="230" fill="#C9D1D9" font-size="17">AWS  ·  GCP  ·  Docker  ·  Git  ·  CI/CD</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc"><title id="title">Vijay Kumawat technology stack</title><desc id="desc">Frontend, backend, database, cloud and architecture technologies.</desc><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#ff4d24"/><stop offset="1" stop-color="#ffb02e"/></linearGradient><style>text{font-family:Arial,sans-serif;fill:#f5f5f5}.h{font-size:24px;font-weight:700;fill:#ff9b2f}.t{font-size:19px}</style></defs><rect width="1200" height="300" rx="22" fill="#0b0b10" stroke="#9d2b1d" stroke-width="3"/><path d="M24 66H1176" stroke="url(#g)" stroke-width="3"/><text x="32" y="43" class="h">FRONTEND</text><text x="32" y="103" class="t">React.js  •  Next.js  •  JavaScript  •  TypeScript  •  Tailwind CSS</text><text x="32" y="153" class="h">BACKEND &amp; ARCHITECTURE</text><text x="32" y="193" class="t">Node.js  •  Express.js  •  Laravel  •  PHP  •  REST APIs  •  Microservices  •  RBAC</text><text x="32" y="243" class="h">DATA, CLOUD &amp; DEVOPS</text><text x="32" y="278" class="t">PostgreSQL  •  MySQL  •  MongoDB  •  Redis  •  AWS  •  GCP  •  Docker  •  Git</text></svg>

@@ -1,27 +1,17 @@
-# Install your GitHub profile
+# Installation & publishing
 
-## Files
-- `README.md` — profile layout and content
-- `assets/hero.svg` — custom hero banner
-- `assets/dev-card.svg` — developer identity card
-- `assets/tech-stack.svg` — custom stack graphic
-- `assets/footer.svg` — custom footer graphic
-- `.github/workflows/snake.yml` — daily contribution-snake generator
+1. Extract this ZIP. The extracted folder is `mrcoder4528-lang/`.
+2. Open your existing profile repository: `https://github.com/mrcoder4528-lang/mrcoder4528-lang`.
+3. Replace the repository contents with the contents of this folder, preserving the `.github/workflows/snake.yml` path.
+4. Commit and push to the default branch (usually `main`).
+5. In GitHub, open **Settings → Actions → General** and ensure workflows are allowed. The workflow requests only `contents: write` permission so it can publish the generated snake to the `output` branch.
+6. Open **Actions → Generate contribution snake** and confirm the workflow completes. The snake will then render in the README. It is also scheduled to run daily.
+7. Add verified project URLs in `README.md` where marked `add verified URL`. Do not leave placeholders in the public profile.
 
-## Publish
-1. Open https://github.com/mrcoder4528-lang/mrcoder4528-lang
-2. Upload/replace `README.md` and the `assets/` folder.
-3. Upload `.github/workflows/snake.yml` to the same path in the repository.
-4. Commit to the `main` branch.
-5. Open repository Settings → Actions → General and ensure Actions are allowed.
-6. Open the Actions tab and run **Generate contribution snake** once using Run workflow.
-7. When the workflow succeeds, it creates the `output` branch. The snake image will then appear in the README.
+## Notes
 
-## Personalize before publishing
-- Confirm the LinkedIn URL and email in `README.md`.
-- Replace the two sample project cards with direct links to public repositories you want to feature.
-- The GitHub stats cards are served by third-party services and may be temporarily unavailable or rate-limited.
-- The typing SVG is also served by a third-party service.
-- Contribution snake generation needs GitHub Actions enabled and repository write permissions for `GITHUB_TOKEN`.
-
-All SVG graphics in `assets/` are original files created for this profile. No external image hosting is required for those graphics.
+- GitHub profile README display requires the repository name to match the username exactly: `mrcoder4528-lang`.
+- GitHub stats, top languages and streak are fetched from third-party public widgets at render time. Their availability and rate limits are controlled by those services.
+- The snake image is generated after the first successful Actions run; it is not bundled as a fake pre-generated contribution history.
+- All local image paths in the README are relative to the repository root.
+- The artwork is newly generated for this profile, not copied from the reference developer's assets.

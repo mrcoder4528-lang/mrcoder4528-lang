@@ -1,143 +1,105 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Vijay Kumawat — Full Stack Engineer" width="100%" />
+<img src="assets/hero-anime.png" alt="Vijay Kumawat — Full Stack Developer" width="100%" />
 
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=FF8A24&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React.js+%7C+Next.js+%7C+Node.js;Building+scalable+Fintech+experiences;Code.+Create.+Innovate.)](https://git.io/typing-svg)
 
-<a href="https://github.com/mrcoder4528-lang">
-  <img src="https://komarev.com/ghpvc/?username=mrcoder4528-lang&style=for-the-badge&color=F45F56&label=PROFILE+VIEWS" alt="Profile views" />
-</a>
-<a href="https://github.com/mrcoder4528-lang?tab=followers">
-  <img src="https://img.shields.io/github/followers/mrcoder4528-lang?style=for-the-badge&color=1D9BF0&label=FOLLOWERS" alt="GitHub followers" />
-</a>
-<a href="mailto:vijaykumawat4528@gmail.com">
-  <img src="https://img.shields.io/badge/LET'S_CONNECT-Email-F45F56?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+**Full Stack Developer · React.js · Next.js · Node.js · Fintech**
 
-<br/><br/>
+[![GitHub](https://img.shields.io/badge/GitHub-mrcoder4528--lang-111111?style=for-the-badge&logo=github)](https://github.com/mrcoder4528-lang) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vijay-kumawat-98a02421b/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vijaykumawat4528@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=F45F56&center=true&vCenter=true&width=700&lines=Building+products+that+scale.;React+%2B+Next.js+%2B+Node.js;Fintech+%7C+Microservices+%7C+Cloud;Turning+complex+problems+into+clean+systems." alt="Typing introduction" />
+📍 Jodhpur, Rajasthan, India · ⚡ 3+ years of experience
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## 🍥 About Me
 
-## `whoami` — Vijay Kumawat
+<table><tr><td width="62%">
 
-Full Stack Developer focused on building reliable web products, scalable APIs, and maintainable distributed systems.
+Hey! I'm **Vijay Kumawat**, a Full Stack Developer with **3+ years of experience** building modern, scalable and user-friendly web applications. I enjoy turning complex ideas into reliable products, especially in fintech and product-focused environments.
 
-- 🧩 3+ years building web and mobile product experiences
-- ⚛️ Frontend engineering with **React.js** and **Next.js**
-- 🛠️ Backend systems with **Node.js**, **Laravel**, and REST APIs
-- 🏦 Product experience across fintech, SaaS, enterprise, e-commerce, and logistics
-- ☁️ Cloud and delivery workflows with **AWS**, **GCP**, and **Docker**
-- 🔐 Interested in authentication, RBAC, payments, observability, and system design
+- 🔭 Building full-stack web products and API-driven applications
+- 🌱 Exploring scalable systems, cloud infrastructure and clean architecture
+- 🧩 Interested in REST APIs, microservices, authentication and RBAC
+- ⚡ I value maintainable code, thoughtful UX and continuous learning
+- 🎯 Current focus: React.js, Next.js, Node.js and fintech
 
-</td>
-<td width="42%" valign="top">
+</td><td width="38%"><img src="assets/about-anime.png" alt="Anime-inspired developer artwork" width="100%"/></td></tr></table>
 
-<img src="assets/dev-card.svg" alt="Developer identity card" width="100%" />
+## ⚔️ Developer Tech Stack
 
-</td>
-</tr>
-</table>
+<img src="assets/tech-stack.svg" alt="Technology stack: frontend, backend, architecture, databases, cloud and DevOps" width="100%"/>
 
-## ⚡ Engineering toolkit
-
-<img src="assets/tech-stack.svg" alt="Technology stack" width="100%" />
-
-<details>
-<summary><b>Toolbox, in text</b></summary>
-<br/>
+### 🧰 Skills & Engineering Tools
 
 | Area | Technologies |
 |---|---|
-| Frontend | React.js, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS |
-| Backend | Node.js, Express.js, Laravel, PHP, REST APIs, Microservices |
-| Data | PostgreSQL, MySQL, MongoDB, Redis |
-| Cloud & DevOps | AWS, Google Cloud, Docker, CI/CD |
-| Engineering | Git, GitHub, Postman, API design, RBAC, payment integrations |
+| **Frontend** | React.js · Next.js · JavaScript · TypeScript · Tailwind CSS |
+| **Backend** | Node.js · Express.js · Laravel · PHP |
+| **Database** | PostgreSQL · MySQL · MongoDB · Redis |
+| **Cloud & DevOps** | AWS · GCP · Docker · Git |
+| **Architecture** | REST APIs · Microservices · Authentication · RBAC |
 
-</details>
+## 🏯 Featured Projects
 
-## 🧪 Selected work
+<img src="assets/projects-banner.png" alt="Anime-inspired featured projects artwork" width="100%"/>
 
-> A few areas I enjoy building. Replace the sample repository links below with the exact public repositories you want to feature.
+<table><tr>
+<td width="50%"><h3>💍 PeppyPlan</h3><b>Wedding and Event Marketplace</b><br/>A marketplace concept connecting people with wedding and event services.<br/><sub>Repository/demo link: <i>add verified URL</i></sub></td>
+<td width="50%"><h3>🩺 Aicaredose</h3><b>Healthcare Application</b><br/>A healthcare-focused application concept for digital care workflows.<br/><sub>Repository/demo link: <i>add verified URL</i></sub></td>
+</tr><tr>
+<td width="50%"><h3>🎮 SparkMind</h3><b>Gaming Application</b><br/>A gaming application project focused on interactive experiences.<br/><sub>Repository/demo link: <i>add verified URL</i></sub></td>
+<td width="50%"><h3>🎊 WeddingToWork</h3><b>Event Marketplace Platform</b><br/>A platform concept for event-related services and workflows.<br/><sub>Repository/demo link: <i>add verified URL</i></sub></td>
+</tr></table>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+> Project descriptions are intentionally high-level. Add verified repository/demo URLs and your own confirmed feature details before publishing.
 
-### 🧭 PeppyPlan
+## 📊 GitHub Statistics
 
-Event marketplace product experience spanning customer, vendor, and admin workflows.
-
-**Focus:** Next.js · Node.js · Microservices · Search · Booking
-
-<a href="https://github.com/mrcoder4528-lang?tab=repositories">Explore repositories ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏗️ Scalable backend systems
-
-API-first services with authentication, permissions, integrations, and operational visibility.
-
-**Focus:** Node.js · PostgreSQL · Redis · Docker · Cloud
-
-<a href="https://github.com/mrcoder4528-lang?tab=repositories">Explore repositories ↗</a>
-
-</td>
-</tr>
-</table>
-
-## 📈 GitHub activity
+<img src="assets/github-stats.svg" alt="Live GitHub statistics heading" width="100%"/>
 
 <div align="center">
 
-<a href="https://github.com/mrcoder4528-lang">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=mrcoder4528-lang&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F45F56&icon_color=F45F56&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
-</a>
-<a href="https://github.com/mrcoder4528-lang">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrcoder4528-lang&layout=compact&hide_border=true&bg_color=0D1117&title_color=F45F56&text_color=C9D1D9" alt="Most used languages" />
-</a>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=mrcoder4528-lang&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff8a24&icon_color=ff4d24&text_color=eeeeee&rank_icon=github" alt="GitHub profile statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrcoder4528-lang&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff8a24&text_color=eeeeee" alt="Most used languages on GitHub"/>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=mrcoder4528-lang&hide_border=true&background=0D1117&ring=F45F56&fire=F45F56&currStreakLabel=F45F56&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" width="90%" />
+<img width="75%" src="https://streak-stats.demolab.com?user=mrcoder4528-lang&theme=dark&hide_border=true&background=0D1117&ring=FF8A24&fire=FF4D24&currStreakLabel=FF8A24" alt="GitHub contribution streak"/>
 
 </div>
 
-## 🐍 Contribution trail
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mrcoder4528-lang/mrcoder4528-lang/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" />
+![Contribution snake](output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+![Contribution snake](output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
 </div>
 
-## 🤝 Find me
+> The snake image is generated by the included GitHub Actions workflow. It appears after the workflow runs successfully on your repository.
+
+## 🍃 My Developer Village
+
+<img src="assets/contribution-village.png" alt="Anime-inspired hidden village developer activity artwork" width="100%"/>
+
+**Build · Learn · Share · Grow** — every contribution is another step on the journey.
+
+## 🤝 Contact & Connect
+
+- **GitHub:** [@mrcoder4528-lang](https://github.com/mrcoder4528-lang)
+- **LinkedIn:** [Vijay Kumawat](https://www.linkedin.com/in/vijay-kumawat-98a02421b/)
+- **Email:** [vijaykumawat4528@gmail.com](mailto:vijaykumawat4528@gmail.com)
+- **Location:** Jodhpur, Rajasthan, India
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/vijay-kumawat-98a02421b/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:vijaykumawat4528@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/mrcoder4528-lang">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+<img src="assets/characters/naruto.gif" width="100" alt="Animated Naruto-inspired character artwork"/> <img src="assets/characters/sasuke.gif" width="100" alt="Animated Sasuke-inspired character artwork"/> <img src="assets/characters/sakura.gif" width="100" alt="Animated Sakura-inspired character artwork"/> <img src="assets/characters/kakashi.gif" width="100" alt="Animated Kakashi-inspired character artwork"/>
 
-<br/><br/>
+<img src="assets/anime-footer.png" alt="Anime-inspired footer artwork" width="100%"/>
 
-<img src="assets/footer.svg" alt="Keep building. Keep learning." width="100%" />
-
-<sub>Designed and built with curiosity · Vijay Kumawat · Jodhpur, India</sub>
+### 🌀 Dream Big. Code Bigger.
+*“A shinobi never gives up on the code.”*
 
 </div>
