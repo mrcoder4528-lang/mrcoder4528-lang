@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140">
+<defs><linearGradient id="f"><stop stop-color="#F45F56"/><stop offset="1" stop-color="#FFB36B"/></linearGradient></defs>
+<rect width="1200" height="140" rx="18" fill="#10131D" stroke="#303846"/>
+<path d="M0 105C210 35 330 155 520 80S860 30 1200 92" fill="none" stroke="url(#f)" stroke-opacity=".35" stroke-width="2"/>
+<text x="600" y="65" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Keep building. Keep learning.</text>
+<text x="600" y="96" fill="#F6A08F" font-family="monospace" font-size="13" letter-spacing="3" text-anchor="middle">MAKE IT WORK  ·  MAKE IT RIGHT  ·  MAKE IT SCALE</text>
+</svg>

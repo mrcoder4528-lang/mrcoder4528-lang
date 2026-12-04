@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="360" viewBox="0 0 460 360">
+<defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171C2B"/><stop offset="1" stop-color="#10131D"/></linearGradient><linearGradient id="a"><stop stop-color="#F45F56"/><stop offset="1" stop-color="#FFB36B"/></linearGradient></defs>
+<rect x="1" y="1" width="458" height="358" rx="22" fill="url(#c)" stroke="#394154"/>
+<text x="28" y="42" fill="#F6A08F" font-family="monospace" font-size="13" letter-spacing="2">DEVELOPER CARD</text>
+<path d="M28 60h404" stroke="#394154"/>
+<circle cx="230" cy="144" r="56" fill="#F45F56" fill-opacity=".13" stroke="#F45F56" stroke-width="2"/>
+<path d="M204 143l18 18 36-40" fill="none" stroke="url(#a)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="230" y="232" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">Vijay Kumawat</text>
+<text x="230" y="258" fill="#B8C0D4" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">Full Stack Developer</text>
+<rect x="28" y="286" width="404" height="42" rx="10" fill="#F45F56" fill-opacity=".12" stroke="#F45F56" stroke-opacity=".4"/>
+<text x="230" y="312" fill="#FFAA96" font-family="monospace" font-size="13" text-anchor="middle">REACT  /  NODE  /  CLOUD</text>
+</svg>
