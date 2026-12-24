@@ -1,1 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc"><title id="title">Vijay Kumawat technology stack</title><desc id="desc">Frontend, backend, database, cloud and architecture technologies.</desc><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#ff4d24"/><stop offset="1" stop-color="#ffb02e"/></linearGradient><style>text{font-family:Arial,sans-serif;fill:#f5f5f5}.h{font-size:24px;font-weight:700;fill:#ff9b2f}.t{font-size:19px}</style></defs><rect width="1200" height="300" rx="22" fill="#0b0b10" stroke="#9d2b1d" stroke-width="3"/><path d="M24 66H1176" stroke="url(#g)" stroke-width="3"/><text x="32" y="43" class="h">FRONTEND</text><text x="32" y="103" class="t">React.js  •  Next.js  •  JavaScript  •  TypeScript  •  Tailwind CSS</text><text x="32" y="153" class="h">BACKEND &amp; ARCHITECTURE</text><text x="32" y="193" class="t">Node.js  •  Express.js  •  Laravel  •  PHP  •  REST APIs  •  Microservices  •  RBAC</text><text x="32" y="243" class="h">DATA, CLOUD &amp; DEVOPS</text><text x="32" y="278" class="t">PostgreSQL  •  MySQL  •  MongoDB  •  Redis  •  AWS  •  GCP  •  Docker  •  Git</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Vijay Kumawat technology stack</title>
+  <desc id="desc">Animated Naruto-inspired developer tech stack featuring Next.js, Go, TypeScript, Node.js, databases, cloud and DevOps.</desc>
+  <defs>
+    <linearGradient id="chakra" x1="0%" x2="100%" y1="0%" y2="0%">
+      <stop offset="0%" stop-color="#ff4d24">
+        <animate attributeName="stop-color" values="#ff4d24;#ffb02e;#ff6b00;#ff4d24" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#ffb02e">
+        <animate attributeName="stop-color" values="#ffb02e;#ff4d24;#00e5ff;#ffb02e" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#00add8">
+        <animate attributeName="stop-color" values="#00add8;#ff8a24;#00add8" dur="5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d14"/>
+      <stop offset="100%" stop-color="#12101a"/>
+    </linearGradient>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; }
+      .h { font-size: 20px; font-weight: 800; letter-spacing: 1.5px; fill: #ff9b2f; }
+      .h-go { font-size: 20px; font-weight: 800; letter-spacing: 1.5px; fill: #22d3ee; }
+      .t { font-size: 18px; fill: #f1f5f9; }
+      .sub { font-size: 13px; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="326" rx="22" fill="url(#bg)" stroke="url(#chakra)" stroke-width="3">
+    <animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <path d="M28 68 H1172" stroke="url(#chakra)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Header -->
+  <text x="34" y="45" class="h">⚔️  SHINOBI TECH ARSENAL</text>
+  <text x="1166" y="45" text-anchor="end" class="sub">FULL-STACK · NEXT.JS + GO · FINTECH</text>
+
+  <!-- Floating chakra spark dots -->
+  <circle cx="1090" cy="112" r="4" fill="#ff8a24" opacity="0.7">
+    <animate attributeName="cy" values="112;96;112" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1135" cy="200" r="3" fill="#22d3ee" opacity="0.6">
+    <animate attributeName="cy" values="200;182;200" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.85;0.2" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Row 1: Frontend -->
+  <text x="34" y="106" class="h">FRONTEND &amp; MOBILE</text>
+  <text x="34" y="135" class="t">React.js  •  Next.js 16.5 (App Router / Turbopack)  •  TypeScript  •  JavaScript  •  Tailwind CSS  •  React Native  •  Recharts</text>
+
+  <!-- Row 2: Backend & Go -->
+  <text x="34" y="180" class="h-go">BACKEND, GO &amp; ARCHITECTURE</text>
+  <text x="34" y="209" class="t">Go (Golang net/http &amp; route.go)  •  Node.js  •  Express.js  •  Laravel / PHP  •  REST APIs  •  SSE Streaming  •  JWT  •  RBAC</text>
+
+  <!-- Row 3: Data & Cloud -->
+  <text x="34" y="254" class="h">DATABASES, CLOUD &amp; DEVOPS</text>
+  <text x="34" y="283" class="t">PostgreSQL  •  SQLite  •  MySQL  •  MongoDB  •  Redis  •  Docker  •  AWS  •  GCP / Cloud Run  •  Firebase  •  GitHub Actions</text>
+
+  <!-- Bottom progress shimmer -->
+  <rect x="34" y="305" width="1132" height="3" rx="2" fill="#1e293b"/>
+  <rect x="34" y="305" width="240" height="3" rx="2" fill="url(#chakra)">
+    <animate attributeName="x" values="34;926;34" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
