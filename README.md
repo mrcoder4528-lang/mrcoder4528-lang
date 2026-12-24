@@ -103,10 +103,7 @@ Hey! I'm **Vijay Kumawat**, a Full Stack Developer with **3+ years of experience
 
 | Product | Domain | Role Focus |
 |---|---|---|
-| 💍 **PeppyPlan** | Wedding & Event Marketplace | Platform connecting customers with event & wedding vendors |
-| 🩺 **Aicaredose** | Healthcare | Digital care workflows & user-centric web experience |
 | 🎮 **SparkMind** | Interactive Gaming | Engaging frontend experiences & responsive interfaces |
-| 🎊 **WeddingToWork** | Event Services Platform | Marketplace workflows & vendor coordination |
 
 ---
 
